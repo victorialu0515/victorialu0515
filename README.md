@@ -3,7 +3,7 @@
 ## 🌟 About Me
 
 - Studying CS at **Georgia Tech**
-- Interested in **AI**, **UI/UX Design**, and **Robotics**
+- Interested in **AI**, **Fintech**, and **Robotics**
 - Always exploring new technologies and creative problem-solving approaches
 - Currently learning and growing in multiple domains of CS
 

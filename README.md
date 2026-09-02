@@ -4,8 +4,7 @@
 
 - Studying CS at **Georgia Tech**
 - Interested in **AI**, **Fintech**, and **Robotics**
-- Always exploring new technologies and creative problem-solving approaches
-- Currently learning and growing in multiple domains of CS
+- Always trying new things!
 
 ### 🛠️ Tech Stack
 
@@ -23,8 +22,8 @@
 ## 📫 Let's Connect!
 
 - 💼 [LinkedIn](https://linkedin.com/in/victorialu0515)
-- 🌐 Portfolio: *Coming Soon!*
-- 📧 Feel free to reach out for collaborations or just to chat about tech!
+- 🌐 [Portfolio](https://victoria-portfolio-5ofk.vercel.app/)
+- 📧 Feel free to reach out!
 
 ---
 

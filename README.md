@@ -21,8 +21,8 @@
 
 ## 📫 Let's Connect!
 
-- 💼 [LinkedIn](https://linkedin.com/in/victorialu0515)
-- 🌐 [Portfolio](https://victoria-portfolio-5ofk.vercel.app/)
+- 💼 [LinkedIn](https://linkedin.com/in/victoria-fiona-lu)
+- 🌐 [Portfolio](https://victorialu.dev)
 - 📧 Feel free to reach out!
 
 ---
